@@ -13,5 +13,6 @@ while True:
 
     response = requests.get("https://text.pollinations.ai/" + quote(question))
 
+
     print("AI:", response.text)
     print()
